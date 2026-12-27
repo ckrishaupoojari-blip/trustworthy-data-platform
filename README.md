@@ -2,7 +2,7 @@
 
 A self-healing data platform with **data contracts, lineage, automatic incident response and a governed AI assistant**. It catches bad data at the door, blocks it before it reaches business reports, finds exactly what it would have damaged, pauses only that part, alerts the owner, repairs the data and measures how long every step took.
 
-<!-- DEMO-VIDEO -->
+**Demo video:** [watch it here](https://drive.google.com/file/d/1RMg5SmZeUd0Zgb-JmHkiy1tKdqKGSkBN/view?usp=sharing)
 
 ![Architecture](docs/architecture.png)
 
