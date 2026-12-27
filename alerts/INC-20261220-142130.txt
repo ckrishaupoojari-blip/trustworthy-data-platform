@@ -1,0 +1,11 @@
+To: data-team@example.com
+[INC-20261220-142130] DATA INCIDENT
+Cause: silver.amount_in_range: 500 amounts outside 0-10000
+Affected datasets: gold/daily_city_sales, gold/executive_report, quality/check_results, rag/chunks, silver/orders, staging/gold_daily_city_sales, staging/silver_orders
+Affected jobs: orders_pipeline.gold_audit, orders_pipeline.gold_build, orders_pipeline.gold_publish, orders_pipeline.silver_audit, orders_pipeline.silver_publish, rag_index, revenue_report.build_exec_report
+Paused pipelines: orders_pipeline, revenue_report
+Still running: hello_lineage, restaurant_catalog
+
+To: data-team@example.com
+[INC-20261220-142130] RESOLVED automatically in 73s. Bronze rolled back, pipeline re-ran successfully, paused pipelines resumed.
+

@@ -1,0 +1,14 @@
+
+Question: Why did the pipeline fail?   (role: engineer)
+
+Based on the retrieved sources:
+- How the controller responds to an incident. The controller watches orders_pipeline. When a run fails it finds the failed quality check, asks Marquez which datasets and jobs are downstream of the failure (the blast radius), and pauses only the Airflow pipelines that are affected. Unrelated pipelines such as restaurant_catalog keep running. It alerts the data owner, moves the bad rows to quarantine (or rolls Bronze back to the last good version if the bad rows cannot be isolated), re-runs the pipeline, and resumes the paused pipelines when the re-run succeeds. Every step is recorded in the ... [S1]
+- Quality check failure in pipeline run manual__2026-12-16T19:25:38.396407+00:00: silver.amount_in_range FAILED (500 amounts outside 0-10000) at 2026-12-16T19:26:33 [S2]
+- Quality check failure in pipeline run manual__2026-12-16T14:30:27.814578+00:00: silver.amount_in_range FAILED (500 amounts outside 0-10000) at 2026-12-16T14:31:13 [S3]
+- Quality check failure in pipeline run manual__2026-12-15T18:50:04.439901+00:00: silver.amount_in_range FAILED (500 amounts outside 0-10000) at 2026-12-15T18:50:29 [S4]
+
+Sources:
+  [S1] runbook:how-the-controller-responds-to-an-incident | docs/runbook.md | version 3f361dc0c7e3 | indexed 2026-12-18T21:17:20
+  [S2] check:manual__2026-12-16T19:25:38.396407+00:00 | lakehouse/quality/check_results | version 7c995e8719b2 | indexed 2026-12-18T21:17:20
+  [S3] check:manual__2026-12-16T14:30:27.814578+00:00 | lakehouse/quality/check_results | version b1d15e56d2b5 | indexed 2026-12-18T21:17:20
+  [S4] check:manual__2026-12-15T18:50:04.439901+00:00 | lakehouse/quality/check_results | version 1c78d836cad4 | indexed 2026-12-18T21:17:20

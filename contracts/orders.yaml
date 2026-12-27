@@ -1,0 +1,12 @@
+name: orders
+version: 1
+owner: data-team@example.com
+fields:
+  order_id:       {type: integer, required: true}
+  customer_id:    {type: integer, required: true}
+  restaurant_id:  {type: integer, required: true}
+  city:           {type: string,  required: true}
+  amount:         {type: number,  required: true, min: 0}
+  status:         {type: string,  required: true, allowed: [placed, delivered, cancelled]}
+  customer_email: {type: string,  required: true}
+  created_at:     {type: string,  required: true}

@@ -1,0 +1,20 @@
+  HIT   Why did the pipeline fail?   -> ['runbook:how-the-controller-responds-to-an-incident', 'check:manual__2026-12-16T19:25:38.396407+00:00', 'check:manual__2026-12-16T14:30:27.814578+00:00']
+        answer: expected fact YES | valid citations YES | claims supported YES | 95s
+  HIT   Which pipelines were paused during the incident?   -> ['runbook:how-the-controller-responds-to-an-incident', 'alert:INC-20261215-185036.txt', 'alert:INC-20261216-143118.txt']
+        answer: expected fact YES | valid citations NO  | claims supported YES | 50s
+  HIT   How long did recovery take?   -> ['incident:INC-20261215-185036:summary', 'incident:INC-20261216-143118:summary', 'incident:INC-20261216-192639:summary']
+        answer: expected fact YES | valid citations YES | claims supported NO  | 38s
+  HIT   What does the amount_in_range check verify?   -> ['checks:summary', 'check:manual__2026-12-16T19:25:38.396407+00:00', 'check:manual__2026-12-16T14:30:27.814578+00:00']
+        answer: expected fact YES | valid citations YES | claims supported YES | 21s
+  HIT   What should I do when records land in the dead letter queue?   -> ['dlq:summary', 'runbook:platform-overview', 'runbook:what-to-do-when-records-land-in-the-dlq']
+        answer: expected fact NO  | valid citations YES | claims supported YES | 20s
+  HIT   Who owns the orders data?   -> ['runbook:data-contract-orders', 'alert:INC-20261215-185036.txt', 'alert:INC-20261216-143118.txt']
+        answer: expected fact NO  | valid citations YES | claims supported YES | 48s
+  HIT   What is the Bronze layer?   -> ['runbook:data-layers-explained', 'incident:INC-20261216-192639:summary', 'incident:INC-20261215-185036:summary']
+        answer: expected fact YES | valid citations YES | claims supported YES | 28s
+  HIT   What happens to the bad rows?   -> ['incident:INC-20261216-192639:summary', 'runbook:known-limitations', 'runbook:how-the-controller-responds-to-an-incident']
+        answer: expected fact YES | valid citations YES | claims supported YES | 42s
+
+retrieval hit rate (top 3, engineer): 8/8
+access control: 0 restricted chunks leaked to the analyst role in 23 retrieved chunks
+generated answers (llama3.2:1b): 6/8 mention the expected fact, 7/8 cite valid sources, 7/8 have all numbers and names supported by the cited source, average 43s per answer

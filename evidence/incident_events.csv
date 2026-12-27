@@ -1,0 +1,22 @@
+incident_id,ts,event,detail
+INC-20261216-192639,2026-12-16T19:30:07.717447+00:00,RECOVERED,"{""detect_s"": 6.4, ""contain_s"": 5.1, ""recover_s"": 207.7, ""resumed"": [""orders_pipeline"", ""revenue_report""]}"
+INC-20261216-192639,2026-12-16T19:26:49.180673+00:00,RERUN_STARTED,manual__2026-12-16T19:26:48.604304+00:00
+INC-20261216-192639,2026-12-16T19:26:47.520001+00:00,QUARANTINED,500 bad rows moved from Bronze to quarantine; all other rows kept (1028314 in Bronze)
+INC-20261216-192639,2026-12-16T19:26:45.141507+00:00,ALERT_SENT,to data-team@example.com
+INC-20261216-192639,2026-12-16T19:26:45.084557+00:00,PAUSED,"paused=['orders_pipeline', 'revenue_report']; still running=['hello_lineage', 'restaurant_catalog']; contained in 5.1s"
+INC-20261216-192639,2026-12-16T19:26:43.591258+00:00,BLAST_RADIUS,"datasets=['gold/daily_city_sales', 'gold/executive_report', 'quality/check_results', 'silver/orders', 'staging/gold_daily_city_sales', 'staging/silver_orders']; jobs=['orders_pipeline.gold_audit', 'orders_pipeline.gold_build', 'orders_pipeline.gold_publish', 'orders_pipeline.silver_audit', 'orders_pipeline.silver_publish', 'revenue_report.build_exec_report']"
+INC-20261216-192639,2026-12-16T19:26:43.407183+00:00,DETECTED,silver.amount_in_range: 500 amounts outside 0-10000 (run manual__2026-12-16T19:25:38.396407+00:00); detected 6.4s after the failing check
+INC-20261216-143118,2026-12-16T14:32:54.948685+00:00,RECOVERED,"{""detect_s"": 5.7, ""contain_s"": 5.3, ""recover_s"": 96.1, ""resumed"": [""orders_pipeline"", ""revenue_report""]}"
+INC-20261216-143118,2026-12-16T14:31:25.639291+00:00,RERUN_STARTED,manual__2026-12-16T14:31:25.385977+00:00
+INC-20261216-143118,2026-12-16T14:31:24.350908+00:00,ROLLED_BACK,Bronze restored from version 26 to last good version 25
+INC-20261216-143118,2026-12-16T14:31:24.206527+00:00,ALERT_SENT,to data-team@example.com
+INC-20261216-143118,2026-12-16T14:31:24.163810+00:00,PAUSED,"paused=['orders_pipeline', 'revenue_report']; still running=['hello_lineage', 'restaurant_catalog']; contained in 5.3s"
+INC-20261216-143118,2026-12-16T14:31:22.346161+00:00,BLAST_RADIUS,"datasets=['gold/daily_city_sales', 'gold/executive_report', 'quality/check_results', 'silver/orders', 'staging/gold_daily_city_sales', 'staging/silver_orders']; jobs=['orders_pipeline.gold_audit', 'orders_pipeline.gold_build', 'orders_pipeline.gold_publish', 'orders_pipeline.silver_audit', 'orders_pipeline.silver_publish', 'revenue_report.build_exec_report']"
+INC-20261216-143118,2026-12-16T14:31:21.882691+00:00,DETECTED,silver.amount_in_range: 500 amounts outside 0-10000 (run manual__2026-12-16T14:30:27.814578+00:00); detected 5.7s after the failing check
+INC-20261215-185036,2026-12-15T18:52:05.706608+00:00,RECOVERED,"{""detect_s"": 7.5, ""contain_s"": 2.2, ""recover_s"": 88.9, ""resumed"": [""orders_pipeline"", ""revenue_report""]}"
+INC-20261215-185036,2026-12-15T18:50:39.828717+00:00,RERUN_STARTED,manual__2026-12-15T18:50:39.700808+00:00
+INC-20261215-185036,2026-12-15T18:50:39.058911+00:00,ROLLED_BACK,Bronze restored from version 24 to last good version 23
+INC-20261215-185036,2026-12-15T18:50:38.994308+00:00,ALERT_SENT,to data-team@example.com
+INC-20261215-185036,2026-12-15T18:50:38.979318+00:00,PAUSED,"paused=['orders_pipeline', 'revenue_report']; still running=['hello_lineage', 'restaurant_catalog']; contained in 2.2s"
+INC-20261215-185036,2026-12-15T18:50:38.241632+00:00,BLAST_RADIUS,"datasets=['gold/daily_city_sales', 'gold/executive_report', 'quality/check_results', 'silver/orders', 'staging/gold_daily_city_sales', 'staging/silver_orders']; jobs=['orders_pipeline.gold_audit', 'orders_pipeline.gold_build', 'orders_pipeline.gold_publish', 'orders_pipeline.silver_audit', 'orders_pipeline.silver_publish', 'revenue_report.build_exec_report']"
+INC-20261215-185036,2026-12-15T18:50:37.578600+00:00,DETECTED,silver.amount_in_range: 500 amounts outside 0-10000 (run manual__2026-12-15T18:50:04.439901+00:00); detected 7.5s after the failing check

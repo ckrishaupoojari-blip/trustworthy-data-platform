@@ -1,0 +1,22 @@
+{
+  "WITHOUT the platform": {
+    "Bad orders that reached Silver and Gold": "500",
+    "Gold revenue after the failure": "INR 5,328,132,657 (x16.2 the true value)",
+    "Detected by": "Nobody: the pipeline finished green",
+    "Time to find the cause": "99 s (manual, best case)",
+    "Time to find what is affected": "101 s (manual, best case)",
+    "How long the business saw wrong numbers": "at least 5.2 min, plus however long it took someone to notice",
+    "Time until the data was correct again": "5.2 min after the problem was noticed",
+    "Human steps needed": "5 (investigate, locate, assess impact, fix, re-run and verify)"
+  },
+  "WITH the platform": {
+    "Bad orders that reached Silver and Gold": "0",
+    "Gold revenue after the failure": "unchanged: the bad batch was blocked before publishing",
+    "Detected by": "Quality gate, automatically",
+    "Time to find the cause": "3.6 s (named in the alert)",
+    "Time to find what is affected": "6.3 s (lineage blast radius, affected pipelines paused)",
+    "How long the business saw wrong numbers": "0 s: the bad batch never reached Gold",
+    "Time until the data was correct again": "73 s, automatic (quarantine + re-processing all orders)",
+    "Human steps needed": "0"
+  }
+}

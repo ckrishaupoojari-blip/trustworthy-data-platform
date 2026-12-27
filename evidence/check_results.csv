@@ -1,0 +1,84 @@
+run_id,checked_at,stage,check_name,passed,detail
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:59.027567+00:00,gold,has_rows,True,160 rows
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:59.027567+00:00,gold,reconciles_with_silver,True,gold orders 1028659 vs silver rows 1028659
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:59.027567+00:00,gold,revenue_not_negative,True,0 negative revenue rows
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:59.027567+00:00,gold,no_null_dimensions,True,0 rows with null date/city
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:27.441672+00:00,silver,has_rows,True,1028659 rows
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:27.441672+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:27.441672+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:27.441672+00:00,silver,amount_in_range,True,0 amounts outside 0-10000
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:27.441672+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-16T19:26:48.604304+00:00,2026-12-16T19:29:27.441672+00:00,silver,row_count_not_dropping,True,1028659 vs published 1020200
+manual__2026-12-16T19:25:38.396407+00:00,2026-12-16T19:26:33.580405+00:00,silver,has_rows,True,1027568 rows
+manual__2026-12-16T19:25:38.396407+00:00,2026-12-16T19:26:33.580405+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-16T19:25:38.396407+00:00,2026-12-16T19:26:33.580405+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-16T19:25:38.396407+00:00,2026-12-16T19:26:33.580405+00:00,silver,amount_in_range,False,500 amounts outside 0-10000
+manual__2026-12-16T19:25:38.396407+00:00,2026-12-16T19:26:33.580405+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-16T19:25:38.396407+00:00,2026-12-16T19:26:33.580405+00:00,silver,row_count_not_dropping,True,1027568 vs published 1020200
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:45.576243+00:00,gold,has_rows,True,155 rows
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:45.576243+00:00,gold,reconciles_with_silver,True,gold orders 1020200 vs silver rows 1020200
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:45.576243+00:00,gold,revenue_not_negative,True,0 negative revenue rows
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:45.576243+00:00,gold,no_null_dimensions,True,0 rows with null date/city
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:19.329768+00:00,silver,has_rows,True,1020200 rows
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:19.329768+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:19.329768+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:19.329768+00:00,silver,amount_in_range,True,0 amounts outside 0-10000
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:19.329768+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-16T14:31:25.385977+00:00,2026-12-16T14:32:19.329768+00:00,silver,row_count_not_dropping,True,1020200 vs published 1020200
+manual__2026-12-16T14:30:27.814578+00:00,2026-12-16T14:31:13.157819+00:00,silver,has_rows,True,1020700 rows
+manual__2026-12-16T14:30:27.814578+00:00,2026-12-16T14:31:13.157819+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-16T14:30:27.814578+00:00,2026-12-16T14:31:13.157819+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-16T14:30:27.814578+00:00,2026-12-16T14:31:13.157819+00:00,silver,amount_in_range,False,500 amounts outside 0-10000
+manual__2026-12-16T14:30:27.814578+00:00,2026-12-16T14:31:13.157819+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-16T14:30:27.814578+00:00,2026-12-16T14:31:13.157819+00:00,silver,row_count_not_dropping,True,1020700 vs published 1020200
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:55.313742+00:00,gold,has_rows,True,155 rows
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:55.313742+00:00,gold,reconciles_with_silver,True,gold orders 1020200 vs silver rows 1020200
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:55.313742+00:00,gold,revenue_not_negative,True,0 negative revenue rows
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:55.313742+00:00,gold,no_null_dimensions,True,0 rows with null date/city
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:30.705402+00:00,silver,has_rows,True,1020200 rows
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:30.705402+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:30.705402+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:30.705402+00:00,silver,amount_in_range,True,0 amounts outside 0-10000
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:30.705402+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-15T18:50:39.700808+00:00,2026-12-15T18:51:30.705402+00:00,silver,row_count_not_dropping,True,1020200 vs published 1020200
+manual__2026-12-15T18:50:04.439901+00:00,2026-12-15T18:50:29.300633+00:00,silver,has_rows,True,1020700 rows
+manual__2026-12-15T18:50:04.439901+00:00,2026-12-15T18:50:29.300633+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-15T18:50:04.439901+00:00,2026-12-15T18:50:29.300633+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-15T18:50:04.439901+00:00,2026-12-15T18:50:29.300633+00:00,silver,amount_in_range,False,500 amounts outside 0-10000
+manual__2026-12-15T18:50:04.439901+00:00,2026-12-15T18:50:29.300633+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-15T18:50:04.439901+00:00,2026-12-15T18:50:29.300633+00:00,silver,row_count_not_dropping,True,1020700 vs published 1020200
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:45.453038+00:00,gold,has_rows,True,155 rows
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:45.453038+00:00,gold,reconciles_with_silver,True,gold orders 1020200 vs silver rows 1020200
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:45.453038+00:00,gold,revenue_not_negative,True,0 negative revenue rows
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:45.453038+00:00,gold,no_null_dimensions,True,0 rows with null date/city
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:24.526776+00:00,silver,has_rows,True,1020200 rows
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:24.526776+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:24.526776+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:24.526776+00:00,silver,amount_in_range,True,0 amounts outside 0-10000
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:24.526776+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-15T18:44:43.888407+00:00,2026-12-15T18:45:24.526776+00:00,silver,row_count_not_dropping,True,1020200 vs published 1020200
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:23.090300+00:00,gold,has_rows,True,155 rows
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:23.090300+00:00,gold,reconciles_with_silver,True,gold orders 1020200 vs silver rows 1020200
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:23.090300+00:00,gold,revenue_not_negative,True,0 negative revenue rows
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:23.090300+00:00,gold,no_null_dimensions,True,0 rows with null date/city
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:09.564776+00:00,silver,has_rows,True,1020200 rows
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:09.564776+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:09.564776+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:09.564776+00:00,silver,amount_in_range,True,0 amounts outside 0-10000
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:09.564776+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-14T18:17:46.292166+00:00,2026-12-14T18:18:09.564776+00:00,silver,row_count_not_dropping,True,1020200 vs published 1020200
+manual__2026-12-14T18:12:34.516947+00:00,2026-12-14T18:13:31.547687+00:00,silver,has_rows,True,1020700 rows
+manual__2026-12-14T18:12:34.516947+00:00,2026-12-14T18:13:31.547687+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-14T18:12:34.516947+00:00,2026-12-14T18:13:31.547687+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-14T18:12:34.516947+00:00,2026-12-14T18:13:31.547687+00:00,silver,amount_in_range,False,500 amounts outside 0-10000
+manual__2026-12-14T18:12:34.516947+00:00,2026-12-14T18:13:31.547687+00:00,silver,valid_status,True,0 unknown statuses
+manual__2026-12-14T18:12:34.516947+00:00,2026-12-14T18:13:31.547687+00:00,silver,row_count_not_dropping,True,1020700 vs published 1020200
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:53.078453+00:00,gold,has_rows,True,155 rows
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:53.078453+00:00,gold,reconciles_with_silver,True,gold orders 1020200 vs silver rows 1020200
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:53.078453+00:00,gold,revenue_not_negative,True,0 negative revenue rows
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:53.078453+00:00,gold,no_null_dimensions,True,0 rows with null date/city
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:33.739623+00:00,silver,has_rows,True,1020200 rows
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:33.739623+00:00,silver,unique_order_id,True,0 duplicate ids
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:33.739623+00:00,silver,no_null_keys,True,0 rows with null keys
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:33.739623+00:00,silver,amount_in_range,True,0 amounts outside 0-10000
+manual__2026-12-14T13:54:55.257809+00:00,2026-12-14T13:55:33.739623+00:00,silver,valid_status,True,0 unknown statuses

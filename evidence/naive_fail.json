@@ -1,0 +1,8 @@
+{
+  "bad_orders_in_silver_and_gold": 500,
+  "gold_revenue_before": 328133157.32,
+  "gold_revenue_after": 5328132657.32,
+  "inflation_factor": 16.2377148985402,
+  "pipeline_status": "SUCCESS (nothing checked the data)",
+  "failed_at": "2026-12-17T10:52:13.527731+00:00"
+}

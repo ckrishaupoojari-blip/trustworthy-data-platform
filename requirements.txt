@@ -1,0 +1,8 @@
+confluent-kafka
+psycopg2-binary
+pyyaml
+pyarrow==26.0.1
+deltalake==1.7.0
+duckdb==2.0.1
+streamlit==1.68.0
+openlineage-python==1.56.0
