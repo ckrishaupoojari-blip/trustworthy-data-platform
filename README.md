@@ -71,7 +71,7 @@ Prerequisites: Windows 11 with WSL2 and Ubuntu 24.04, Docker Engine installed in
 
 1. **Get the code and the Marquez lineage server.** The helper scripts expect this project in `~/trustplatform` and Marquez in `~/marquez`:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/REPO-NAME.git ~/trustplatform
+   git clone https://github.com/ckrishaupoojari-blip/trustworthy-data-platform.git ~/trustplatform
    git clone https://github.com/MarquezProject/marquez ~/marquez
    ```
 2. **Python environment:**
